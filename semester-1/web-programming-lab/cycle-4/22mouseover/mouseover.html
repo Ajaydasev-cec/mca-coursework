@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse Over Event</title>
+</head>
+<body>
+    <h2>Mouse Over</h2>
+    <div onmouseover="changeContent()" onmouseout="restoreContent()">
+        <img id="image" width="200" height="150" src="images/image1.jpeg">
+        <h3 id="text">Day</h3>
+    </div>
+
+    <script>
+        function changeContent() {
+            document.getElementById("image").src = "images/image2.jpg";
+            document.getElementById("text").innerHTML = "Night";
+        }
+
+        function restoreContent() {
+            document.getElementById("image").src = "images/image1.jpeg";
+            document.getElementById("text").innerHTML = "Day";
+        }
+    </script>
+</body>
+</html>
