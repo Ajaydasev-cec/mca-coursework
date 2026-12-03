@@ -128,20 +128,3 @@ Laboratory programs covering Python fundamentals, control structures, functions,
 5. **Multilevel Inheritance & Method Overriding (Book Hierarchy)**
    - **Aim:** Create a `Publisher` class (`name`), derive a `Book` class (`title`, `author`), and derive a `Python` class (`price`, `no_of_pages`) to display information about a Python book using base class constructor invocation and method overriding.
 
-## Cycle 5: File Handling and Regular Expressions
-
-1. **Read File Line by Line into a List**
-   - **Aim:** Write a Python program to read a file line by line and store it into a list.
-
-2. **Copy Odd Lines Between Files**
-   - **Aim:** Write a Python program to copy odd lines of one file to another file.
-
-3. **Read CSV Rows as Lists of Strings**
-   - **Aim:** Write a Python program to read each row from a given CSV file and print a list of strings.
-
-4. **Read Specific CSV Columns**
-   - **Aim:** Write a Python program to read specific columns of a given CSV file and print the content of the columns.
-
-5. **Write and Read Dictionary with CSV**
-   - **Aim:** Write a Python program to write a Python dictionary to a CSV file, then read the CSV file back and display its content.
-
