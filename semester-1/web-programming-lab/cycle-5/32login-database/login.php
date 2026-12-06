@@ -40,4 +40,5 @@ if(isset($_POST['login']))
         echo "Invalid Username or Password";
     }
 }
+mysqli_close($conn);
 ?>
