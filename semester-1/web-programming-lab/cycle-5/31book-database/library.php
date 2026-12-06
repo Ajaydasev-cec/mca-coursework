@@ -8,7 +8,7 @@ if (!$conn) {
 if (isset($_POST['insert'])) {
     $a = $_POST['accession'];
     $t = $_POST['title'];
-    $au = $_POST['authors'];
+    $au = $_POST['author'];
     $e = $_POST['edition'];
     $p = $_POST['publisher'];
 
